@@ -7,5 +7,5 @@ We need to have the following implemented by Sunday November 10th 2024:
 - [x] All views sketched
 - [ ] Team use case implemented, tested, and pushed to repo
 - [ ] Minimal program that can be demoed to Craig
-- [ ] Entities decided on
+- [x] Entities decided on
 - [ ] Be able to make calls to chosen API
